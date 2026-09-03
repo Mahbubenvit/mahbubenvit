@@ -75,7 +75,7 @@ Become a **Geospatial Full‑Stack Developer** — combining spatial analytics w
 ---
 
 ## 📫 Contact  
-- Email: **u23112@hnee.de**  
+- Email: **mahbubulalam2019ju@gmail.com**  
 - Location: **Dresden, Germany**
 
 ---
